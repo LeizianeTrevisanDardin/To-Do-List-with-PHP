@@ -1,0 +1,155 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #554940;
+   
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #554940;
+}
+
+/* messages */
+.msg {
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin: 10px 0;
+    width: fit-content;
+    font-weight: bold;
+    /* animation:  fadeOut 3s forwards; */ /*this will fade out the message after 3 seconds, but it can be removed if you want the message to stay until the next action using css*/
+}
+
+/* @keyframes fadeOut {
+    0% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { opacity: 0};
+} */
+
+.close-btn {
+    margin-left: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.msg-success {
+    color: whitesmoke;
+    background-color: #879A77;
+    border: 1px solid #879A77;
+}
+
+.msg-error {
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+/* inline forms */
+.inline {
+    display: inline;
+}
+
+/* spacing between tasks */
+.task-item {
+    margin-bottom: 10px;
+}
+
+/* container for tasks */
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+    display: block;
+}
+.btn {
+    background-color: #A67C52;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color:#C9AD93;
+}
+
+.placeholder {
+    padding: 5px;
+    width: 70%;
+    border: 1px solid #C9AD93;
+    border-radius: 2px;
+    color: #A67C52;
+}
+
+.title{
+    text-align: center;
+    color: #A67C52;
+    margin-bottom: 50px;
+}
+
+:root {
+    --flip-h: 44px;
+    --flip-gap: 10px;
+    --flip-step: calc(var(--flip-h) + var(--flip-gap));
+}
+
+#flip {
+  height: var(--flip-h);
+  overflow: hidden;
+  margin: 10px 0 18px;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+.flip-track {
+  display: flex;
+  flex-direction: column;
+  gap: var(--flip-gap);
+
+  transform: translateY(calc(-3 * var(--flip-step)));
+  animation: flipDown 10s linear infinite;
+  will-change: transform;
+
+}
+
+.flip-item {
+    height: var(--flip-h);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 14px;
+    border-radius: 10px;
+
+
+    background: #D7e5F0;
+    color: #554940;
+    font-weight: bold;
+
+}
+
+.flip-item:nth-child(2) {
+    background: #A67C52;
+    color: whitesmoke;
+}
+
+.flip-item:nth-child(3) {
+    background: #879A77;
+    color: whitesmoke;
+}
+
+@keyframes flipDown{
+  0%, 20%   { transform: translateY(calc(-3 * var(--flip-step))); }
+  25%, 45%  { transform: translateY(calc(-2 * var(--flip-step))); }
+  50%, 70%  { transform: translateY(calc(-1 * var(--flip-step))); }
+  75%, 99.99% { transform: translateY(0); }
+  100% { transform: translateY(calc(-3 * var(--flip-step))); }
+}
+
